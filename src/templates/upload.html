@@ -1,0 +1,33 @@
+<!-- upload.html -->
+<div id="uploadSection" class="space-y-8 section-transition section-visible">
+    <div class="card rounded-3xl p-10">
+        <div class="upload-area rounded-2xl p-12 text-center cursor-pointer" id="dropZone">
+            <div class="relative z-10">
+                <i class="fas fa-cloud-upload-alt text-6xl text-indigo-500 mb-6"></i>
+                <h2 class="text-2xl font-bold text-gray-800 mb-3">上传文件</h2>
+                <p class="text-gray-600 mb-8 text-lg">点击选择文件或拖拽文件到此处</p>
+
+                <input type="file" id="fileInput" name="file" class="hidden">
+
+                <div class="flex justify-center space-x-6">
+                    <button id="selectFileBtn" class="btn-primary text-white">
+                        <i class="fas fa-folder-open mr-2"></i>选择文件
+                    </button>
+                    <button id="startUploadBtn" class="btn-primary text-white" disabled>
+                        <i class="fas fa-rocket mr-2"></i>开始上传
+                    </button>
+                </div>
+
+                <p id="selectedFileName" class="mt-6 text-gray-600 font-medium"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI 标签结果 -->
+    <div id="uploadResult" class="card rounded-3xl p-10 hidden">
+        <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+            <i class="fas fa-magic mr-3 text-purple-500 text-xl"></i>AI 生成标签
+        </h2>
+        <div id="tagContainer" class="flex flex-wrap gap-3"></div>
+    </div>
+</div>
